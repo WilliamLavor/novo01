@@ -1,0 +1,102 @@
+{
+  "header": {
+    "title": "FICHA DE PERSONAGEM",
+    "system": "SISTEMA CR-170",
+    "name": "Hay-uh",
+    "class": "Hacker",
+    "level": "[Nível]"
+  },
+  "attributes": {
+    "title": "Atributos",
+    "items": [
+      "Pontos de vida: 64/64",
+      "Pontos de determinação: 61/75",
+      "Classe de armadura: 16",
+      "FOR 9 (-1)   DEX 12 (+1)   CON 14 (+2)",
+      "INT 16 (+3)   SAB 12 (+1)   CAR 14 (+2)"
+    ]
+  },
+  "skills": {
+    "title": "Perícias",
+    "categories": [
+      {
+        "name": "DEX",
+        "skills": "Acrobacia +6 | Furtividade +10 | Pontaria +10 | Reflexos  +6"
+      },
+      {
+        "name": "FOR",
+        "skills": "Atletismo +5 | Luta +5"
+      },
+      {
+        "name": "CON",
+        "skills": "Fortitude +7"
+      },
+      {
+        "name": "CAR",
+        "skills": "Adestramento +7 | Artes +7 | Diplomacia +7 | Enganação +13 | Intimidação +7"
+      },
+      {
+        "name": "INT",
+        "skills": "Infiltração +14 | Invasão +15 | Percepção +8 | Investigação +14 | Tática +18"
+      },
+      {
+        "name": "SAB",
+        "skills": "Intuição +10 | Medtech +10 | Pilotagem +6 | Religião +6 | Tecnologia +12 | Vontade +10"
+      }
+    ]
+  },
+  "implants": {
+    "title": "Implantes",
+    "items": [
+      "Detonadores",
+      "Pulga sabotadora",
+      "Implante Chronus",
+      "Parede Holográfica",
+      "Pulgas reparadoras"
+    ],
+    "description": "Detonadores: você dispara uma bomba pegajosa que gruda no seu inimigo. Gastando 2PD e uma ação padrão realiza um teste de pontaria, caso acerte causa 4d10 de dano no alvo, e metade do dano a quem estiver adjacente a ele.\n\nPulga sabotadora: Vc dispara um pequeno dispositivo magnético que se acopla no inimigo, se infiltrando em seu sistema. Vc gasta 7PD e uma ação Padrão. Após uma rodada do dispositivo estar acoplado ele desativa temporariamente todos os sistemas do seu alvo, vc deve rodar um infiltração contra a fortitude ou vontade do alvo e caso ele falhe ele fica paralizado, no turno seguinte o teste deve ser refeito porém o alvo tem +10 para resistir. Paralizado: o alvo não pode realizar ações ou reações, além de ficar imóvel.\nImplante Chronus: Na sua coluna é injetado uma quantidade considerável de adrenalina, o mundo começa a se mover mais devagar, vc consegue entender melhor seus arredores, vc mantém a mesma velocidade porém se mantém atento a tudo. Você ganha uma reação adicional (por 1d4 rodadas).\nParede Holográfica: Como um reflexo vc cria uma parede que repele qualquer tipo de movimento hostil. Com 4PD e uma reação vc pode receber 22 de RD do ataque q iria receber.\nPulgas reparadoras: Você dispara robôs em forma de disco que soltam um catalisador de regeneração, além de reatar as partes quebradas. Você pode:como ação padrão e 2 PD - curar 3d6 + 3\ncomo ação padrão e 4 PD - curar 5d8 + 6\ncomo ação padrão e 7 PD - curar 8d10 + 12\n"
+  },
+  "talents": {
+    "title": "Talentos",
+    "items": [
+      "Hacker furtivo",
+      "Mestre da esquiva",
+      "Franco atirador",
+      "Invasor experiente",
+      "Mente sã"
+    ],
+    "descriptions": [
+      {
+        "name": "[Nome do Talento]",
+        "text": "[Descrição detalhada do talento]"
+      }
+    ]
+  },
+  "uniqueTalent": {
+    "title": "Talento Único",
+    "name": "Especialista em Tecnologia",
+    "description": "Especialista em Tecnologia - Você estudou muito e seus conhecimentos são extremamente apurados e específicos. Você recebe +2 em tecnologia, e se vc utilizar essa perícia para entender como funciona algo, se seu resultado for alto o suficiente além do funcionamento, vc sabe de onde essa tecnologia veio."
+  },
+  "inventory": {
+    "title": "Inventário",
+    "items": [
+      "* Notebook: um utensílio de tecnologia, enquanto empunhado recebe +2 nessa perícia",
+      "* Sniper retrátil:                                                            Revolver: causa 3d6 de dano balístico                                            Sniper: causa 4d8 de dano, ambas têm crítico 18 (2x)",
+      "* Armadilha sônica - Vc dispara uma pequena esfera que solta uma rajada sônica que atordoa quem ouvir diretamente.",
+      "* Medkit - Necessário para socorrer alguém que esteja muito ferido",
+      "* Óculos de identificação - Você consegue travar sua visão em um alvo já revelado."
+    ]
+  },
+  "notes": {
+    "title": "Anotações Extras",
+    "items": [
+      "[Anotação 1]",
+      "[Anotação 2]",
+      "[Anotação 3]"
+    ]
+  },
+  "intention": {
+    "title": "Nome da Intenção",
+    "description": "Descrição da intenção (ex: Finalize um alvo, sem levar dano dele)"
+  }
+}
